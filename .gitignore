@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.env
+outputs/*
+!outputs/.gitkeep
+# CSV'yi GitHub'a eklemek istemezsen a?a??daki sat?r? etkinle?tir:
+# data/*.csv
